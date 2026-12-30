@@ -3,6 +3,7 @@
 *.dll
 *.pdb
 *.zip
+!/download/*.zip
 /Light/
 /Voice/
 /Models
