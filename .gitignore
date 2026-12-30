@@ -1,0 +1,16 @@
+# Build output and third-party binaries (see README.md)
+*.exe
+*.dll
+*.pdb
+*.zip
+/Light/
+/Voice/
+/Models
+/work/
+__pycache__/
+# Secrets and local data
+.env*
+*.key
+*.pem
+settings.dat
+*.dat

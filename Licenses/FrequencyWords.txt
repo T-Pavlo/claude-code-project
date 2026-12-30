@@ -1,0 +1,11 @@
+FrequencyWords — Hermit Dave and contributors
+Source: https://github.com/hermitdave/FrequencyWords/tree/master/content/2018
+Corpus: OpenSubtitles2018, https://opus.nlpl.eu/OpenSubtitles2018.php
+Content license: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The bundled word lists and their extracted subsets are distributed under
+the same CC BY-SA 4.0 license. Source/en.txt contains en/en_50k.txt.
+Source/uk.txt and Source/ru.txt contain the first 105000 lines of
+uk/uk_full.txt and ru/ru_full.txt respectively, with normalized line endings.
+These data are also embedded in Sufler.exe for offline use.
